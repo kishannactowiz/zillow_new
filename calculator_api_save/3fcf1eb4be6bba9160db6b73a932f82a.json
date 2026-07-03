@@ -1,0 +1,147 @@
+{
+    "data": {
+        "property": {
+            "affordabilityEstimateV2": {
+                "monthly": {
+                    "homeownersInsurance": 147.0,
+                    "principalAndInterest": 2140.0,
+                    "privateMortgageInterest": 0.0,
+                    "propertyTax": 642.0,
+                    "hoaFees": 0.0,
+                    "propertyTaxDetails": {
+                        "monthlyAmount": 642.0,
+                        "annualRateInPercentage": 1.75,
+                        "__typename": "PropertyTaxDetails"
+                    },
+                    "__typename": "AffordabilityEstimateBreakdown"
+                },
+                "monthlyCostCalculatorData": {
+                    "mortgageCTA": {
+                        "routingURL": "https://www.zillow.com/homeloans/eligibility/?&source=Zillow&channel=FSHDP_App&utm_source=zillow&utm_medium=referral&utm_campaign=zhl_fshdp_monthlycost_pre-qualification_app&propertyValue=440000&propertyType=SingleFamilyHome&cityOrZip=77004&monthlyHoaFee=0null",
+                        "ctaCopyText": "Get pre-qualified",
+                        "__typename": "MortgageCTA"
+                    },
+                    "__typename": "MonthlyCostCalculator"
+                },
+                "mortgageChipData": {
+                    "isPersonalized": false,
+                    "mortgageCTA": {
+                        "personalizedCta": {
+                            "navAction": {
+                                "__typename": "ZHLUrlNavAction",
+                                "showAbad": false,
+                                "analyticsTag": "",
+                                "clickstreamMetadata": null,
+                                "urlExperience": {
+                                    "ctaUrl": "https://www.zillow.com/homeloans/eligibility/?&source=Zillow&channel=FSHDP_App&utm_source=zillow&utm_medium=referral&utm_campaign=zhl_fshdp_chip_pre-qualification&propertyValue=440000&propertyType=SingleFamilyHome&cityOrZip=77004&monthlyHoaFee=0null",
+                                    "authAssuranceLevel": "AAL0",
+                                    "__typename": "ZHLUrlNavSystemBrowserExperience"
+                                }
+                            },
+                            "text": "Get pre-qualified",
+                            "buttonType": "TEXT_ONLY",
+                            "__typename": "ZHLStandardButton"
+                        },
+                        "personalizedCtaCopyText": "Get pre-qualified",
+                        "personalizedRoutingURL": "https://www.zillow.com/homeloans/eligibility/?&source=Zillow&channel=FSHDP_App&utm_source=zillow&utm_medium=referral&utm_campaign=zhl_fshdp_chip_pre-qualification&propertyValue=440000&propertyType=SingleFamilyHome&cityOrZip=77004&monthlyHoaFee=0null",
+                        "ctaCopyText": "Get pre-qualified",
+                        "__typename": "MortgageCTA"
+                    },
+                    "__typename": "MortgageChip"
+                },
+                "usedInputs": {
+                    "downPaymentAmount": 88000.0,
+                    "downPaymentPercent": 20.0,
+                    "fromFinancialProfile": false,
+                    "isDownpaymentPreferencePercent": true,
+                    "creditScore": {
+                        "rangeType": "EXCELLENT",
+                        "__typename": "CreditScoreUsed"
+                    },
+                    "loan": {
+                        "rate": 6.13,
+                        "rateSource": "ZHL",
+                        "loanTypeTerm": "fixed30Year",
+                        "loanDetailsString": "30-year fixed",
+                        "loanTermInMonths": 360,
+                        "amortizationType": "Fixed",
+                        "__typename": "LoanDetails"
+                    },
+                    "__typename": "AffordabilityEstimateInputs"
+                },
+                "totalMonthlyCost": 2929.0,
+                "personalizedPaymentData": {
+                    "hub": {
+                        "hubHero": {
+                            "title": "Estimated payment",
+                            "titleTooltip": {
+                                "title": "Estimated payment",
+                                "bodyCopy": "Zillow calculates a home’s estimated monthly mortgage payment by making standard assumptions about borrower information, which are also used to derive timely, market-driven interest rates.\nZillow Home Loans mortgage interest rates are dependent on a number of factors, including credit score, down payment, and loan term. Interest rates updated daily as of 2AM UTC and includes up to two (2) buydown points of the loan amount on a conforming fixed-rate loan. The actual payment obligation may be greater.",
+                                "mortgageLink": [],
+                                "__typename": "MortgageTooltipInline"
+                            },
+                            "bodyText": "All calculations are estimates and provided by Zillow, Inc. for informational purposes only. Actual amounts may vary.",
+                            "cta": {
+                                "ctaCopyText": "Customize this payment",
+                                "routingURL": "",
+                                "__typename": "MortgageCTA"
+                            },
+                            "estMonthlyPayment": "$2,929/mo",
+                            "monthlyHOAFees": {
+                                "copy": "HOA fees",
+                                "percentageOfTotal": 0,
+                                "showTooltip": false,
+                                "tooltip": null,
+                                "value": "$0",
+                                "__typename": "MortgageLineItem"
+                            },
+                            "monthlyPrincipalAndInterest": {
+                                "copy": "Principal & interest",
+                                "percentageOfTotal": 73,
+                                "showTooltip": false,
+                                "value": "$2,140",
+                                "tooltip": null,
+                                "__typename": "MortgageLineItem"
+                            },
+                            "monthlyTaxesAndInsurance": {
+                                "copy": "All taxes & insurance",
+                                "percentageOfTotal": 27,
+                                "showTooltip": false,
+                                "value": "$789",
+                                "tooltip": null,
+                                "__typename": "MortgageLineItem"
+                            },
+                            "__typename": "MortgageHero"
+                        },
+                        "__typename": "MortgageHub"
+                    },
+                    "__typename": "MortgagePersonalizedPaymentData"
+                },
+                "__typename": "AffordabilityEstimate"
+            },
+            "buyAbilityData": {
+                "__typename": "BuyAbilityHDP",
+                "chipLabel": null,
+                "isEligibleProperty": false,
+                "buyAbilityMetadata": null,
+                "spoke": {
+                    "__typename": "BuyAbilityUnenrolled"
+                },
+                "hub": {
+                    "title": "Monthly payment",
+                    "header": "Know your BuyAbility℠",
+                    "zhlAttributionText": "Powered by",
+                    "bodyText": null,
+                    "ctaButton": {
+                        "ctaCopyText": "Customize this payment",
+                        "enrollmentStatus": "NOT_ENROLLED",
+                        "__typename": "BuyAbilityButton"
+                    },
+                    "__typename": "BuyAbilityUnenrolled"
+                },
+                "financingHub": null
+            },
+            "__typename": "Property"
+        }
+    }
+}
